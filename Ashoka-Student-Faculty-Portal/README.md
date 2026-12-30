@@ -12,3 +12,10 @@ Open the folder in VS Code and use Live Server on `index.html`, or open `index.h
 
 ## Important
 This is a frontend demonstration that stores application data in browser LocalStorage. Do not use real student passwords or private student records.
+## Login 
+Student Login
+- Student ID: AWC2026001
+- Password: student123
+Faculty Login
+- Faculty username: faculty
+- Password: faculty123
